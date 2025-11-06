@@ -1,0 +1,62 @@
+#bayram {
+    width: 100%;
+    padding: 5rem 0;
+    background:
+        /* əvvəl rəng qatını veririk */
+        linear-gradient(rgba(255, 153, 0, 0.461), (rgba(255, 153, 0, 0.461))),
+        /* sonra şəkil qatını */
+        url("https://demo.gloriathemes.com/wp/cloux/wp-content/uploads/2018/01/block-bg-1920x209.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+
+    /* yazılar görünən olsun deyə */
+    input {
+        padding: 10px 14px;
+        border: 1px solid white;
+        outline: none;
+        background-color: transparent;
+
+        &::placeholder {
+            color: white;
+        }
+    }
+
+    select {
+        padding: 11px 20px;
+        border: 1px solid white;
+        background-color: transparent;
+        color: white;
+        width: 100%;
+        outline: none;
+        option{
+            background-color: black;
+        }
+    }
+
+    button {
+        width: 100%;
+        background-color: white;
+        color: orange;
+        padding: 11px 20px;
+        outline: none;
+        border: none;
+        cursor: pointer;
+
+
+    }
+}
+
+@media (max-width:570px) {
+    #bayram{
+        input{
+            width: 100%;
+        }
+        select{
+            width: 100%;
+            font-size: 14px;
+        }
+    }
+    
+}

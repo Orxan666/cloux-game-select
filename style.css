@@ -1,0 +1,53 @@
+@charset "UTF-8";
+#bayram {
+  width: 100%;
+  padding: 5rem 0;
+  background: linear-gradient(rgba(255, 153, 0, 0.461), rgba(255, 153, 0, 0.461)), url("https://demo.gloriathemes.com/wp/cloux/wp-content/uploads/2018/01/block-bg-1920x209.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  /* yazılar görünən olsun deyə */
+}
+#bayram input {
+  padding: 10px 14px;
+  border: 1px solid white;
+  outline: none;
+  background-color: transparent;
+}
+#bayram input::-moz-placeholder {
+  color: white;
+}
+#bayram input::placeholder {
+  color: white;
+}
+#bayram select {
+  padding: 11px 20px;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
+  width: 100%;
+  outline: none;
+}
+#bayram select option {
+  background-color: black;
+}
+#bayram button {
+  width: 100%;
+  background-color: white;
+  color: orange;
+  padding: 11px 20px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 570px) {
+  #bayram input {
+    width: 100%;
+  }
+  #bayram select {
+    width: 100%;
+    font-size: 14px;
+  }
+}/*# sourceMappingURL=style.css.map */
